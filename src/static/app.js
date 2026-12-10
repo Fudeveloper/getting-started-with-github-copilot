@@ -84,3 +84,4 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize
   fetchActivities();
 });
+// Each activity card lists the students already signed up for that activity.
